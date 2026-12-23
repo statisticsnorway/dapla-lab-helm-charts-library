@@ -2,6 +2,14 @@ apiVersion: v1
 entries:
   library-chart:
   - apiVersion: v2
+    created: "2026-12-23T08:10:05.236294738Z"
+    digest: a04666a6fdf91da2ae90f0cdfaac3221e0f154fa7d1e482d3a79019923d978d2
+    name: library-chart
+    type: library
+    urls:
+    - https://github.com/statisticsnorway/dapla-lab-helm-charts-library/releases/download/library-chart-4.9.1/library-chart-4.9.1.tgz
+    version: 4.9.1
+  - apiVersion: v2
     created: "2026-11-06T10:50:03.294804012Z"
     digest: b4f5a348ac488c2b00497eb3c802ae3cbe9ce56521bd356270895e00b10239bc
     name: library-chart
@@ -384,4 +392,4 @@ entries:
     urls:
     - https://github.com/statisticsnorway/dapla-lab-helm-charts-library/releases/download/library-chart-tests-1.0.0/library-chart-tests-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-06T10:50:03.295309919Z"
+generated: "2026-12-23T08:10:05.237024389Z"
