@@ -11,7 +11,7 @@ return the pod configuration for oauth2-proxy which will run as a sidecar in our
 */}}
 {{- define "library-chart.oauth2ProxyPod" -}}
 name: oauth2-proxy
-image: europe-north1-docker.pkg.dev/artifact-registry-5n/dapla-platform-docker/oauth2-proxy:v7.13.0
+image: europe-north1-docker.pkg.dev/artifact-registry-5n/dapla-platform-docker/oauth2-proxy:v7.15.6
 imagePullPolicy: IfNotPresent
 ports:
   - name: http-oauth2
